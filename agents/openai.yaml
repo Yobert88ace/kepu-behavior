@@ -1,0 +1,4 @@
+interface:
+  display_name: "行为科普动画"
+  short_description: "用可编辑的蓝色教学人偶制作行为演示、动作对比和分镜科普短片"
+  default_prompt: "用 $kepu-behavior 制作一个有动作演示和可核对来源的科普短片。"
