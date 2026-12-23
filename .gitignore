@@ -1,0 +1,26 @@
+# Local dependencies and browser/render caches
+node_modules/
+.cache/
+playwright-report/
+
+# Generated media and QA output
+*.mp4
+*.mov
+*.webm
+delivery/
+qa/
+preview/
+output/
+outputs/
+
+# Local editor and Python files
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+
+# Local environment or secret files
+.env
+.env.*
+*.pem
+*.key
