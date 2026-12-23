@@ -1,0 +1,1 @@
+{"name":"cough-lab-v2","private":true,"version":"1.0.0","description":"Original offline cough simulation film","dependencies":{"three":"0.187.0","esbuild":"0.28.2","playwright-core":"1.63.0"}}
