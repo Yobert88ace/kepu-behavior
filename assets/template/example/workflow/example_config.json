@@ -1,0 +1,12 @@
+{
+  "title":"上车先握稳扶杆",
+  "subtitle":"车门关闭前，让手先找到支点。",
+  "accent":"#f5c36b",
+  "propType":"door_grip",
+  "preset":"stand_reach_grip_settle",
+  "duration":4.2,
+  "labelReady":"准备扶稳",
+  "labelReach":"伸手靠近握柄",
+  "labelGrip":"手指环住扶杆",
+  "labelResult":"站稳，再出发"
+}
